@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/kfaeghi-hub/project-xerxes/security/advisories/new
+    about: Use a private report, not a public issue.
+  - name: Discuss ideas
+    url: https://github.com/kfaeghi-hub/project-xerxes/discussions
+    about: Discuss ideas before proposing major changes.
