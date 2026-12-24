@@ -62,5 +62,17 @@ Milestones are based on verified exit conditions, not release-date promises.
 
 **Exit:** usable community-facing service, separately security reviewed.
 
+## Proposed cross-milestone workstream — Adaptive network-aware execution
+
+Pending review of [RFC 0002: Adaptive network-aware execution and workload decomposition](rfcs/0002-adaptive-network-aware-execution.md); tracked in [issue #20](https://github.com/kfaeghi-hub/project-xerxes/issues/20). Existing milestone exits remain unchanged.
+
+- M1: timestamped directional link and hardware inventory, bounded discovery, simulator.
+- M2: feasibility filters, complete-plan scoring and safe task DAG decomposition with local/LAN and shaped-network baselines.
+- M3: retain physical two-GPU-host inference proof; compare compatible partition strategies.
+- M4: verify fenced leases, retry/cancellation, checkpointing and isolation before remote software-development automation; demonstrate safe first-customer build/test/review workload.
+- M5: benchmark strategy adapters and heterogeneous hardware; document limitations and negative results.
+- M6: after security gates, permissioned regional/WAN/P2P and intermittent-node experiments.
+- M7: auditable, verified compute-credit accounting with duplicate-settlement prevention.
+
 ## Research backlog
 Efficient offloading, quantization, compression, heterogeneous parallelism, secure/verifiable inference, federated training and multimodal workloads. These are ideas to investigate, not features already working.
