@@ -47,6 +47,10 @@ Cross-internet tensor parallelism is not the default: repeated small synchroniza
 ## Scheduler
 First reject nodes that fail required model/backend compatibility, allocatable memory, security policy or health. Rank valid execution **plans** based on compute, network transfer, queue time, energy and expected retry cost. Independently selecting the fastest node for every stage is insufficient.
 
+## Proposed adaptive network-aware execution (RFC review pending)
+
+[RFC 0002: Adaptive network-aware execution and workload decomposition](rfcs/0002-adaptive-network-aware-execution.md) extends the existing scheduler with measured path discovery, workload-specific candidate decomposition, mixed-tier execution plans, and safe fallback from local/cluster/LAN to regional, global and intermittent networks. Network tiers are discovery heuristics, not fixed speed thresholds; whole-plan suitability determines placement. Keep privacy, compatibility, correctness and resource limits as hard constraints. If no legal plan exists, queue or fail explicitly rather than relaxing policy. The initial customer workload is trusted AI-assisted software development (isolated build/test/review DAGs); the physical distributed inference milestone remains intact. Implementation and adoption are pending RFC review.
+
 ## Security boundary
 Public workers are untrusted. TLS secures traffic but does not conceal work from the worker performing it. Confidential prompts must be restricted to trusted workers until stronger measures are demonstrated. Do not support arbitrary remote execution in the public alpha.
 

@@ -18,6 +18,10 @@ Project Xerxes is an Apache-2.0 open-source project for research and engineering
 - Keep the network protocol, reference implementation and community development open.
 - Make contributions possible without specialized hardware.
 
+## Proposed adaptive network-aware direction
+
+[RFC 0002: Adaptive network-aware execution and workload decomposition](rfcs/0002-adaptive-network-aware-execution.md) describes how Xerxes could automatically discover connectivity, choose suitable nodes and execution strategies, and split eligible work across progressively broader or slower networks when necessary. The first customer workload is trusted AI-assisted software development; distributed model inference remains a core research track. This direction is proposed for review, not implemented functionality.
+
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md), [ARCHITECTURE.md](ARCHITECTURE.md) and [ROADMAP.md](ROADMAP.md). Contributions to documentation, testing, hardware compatibility, performance and code are welcome.
